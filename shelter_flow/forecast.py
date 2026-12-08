@@ -173,7 +173,9 @@ def main():
             pd.Timestamp(first_day + START_DAYS + YEAR, unit="D"), pd.Timestamp(last_full_day, unit="D")))
     known = known_stays(events, day)
     print(f"Animals in care, including fosters. Not a kennel count. Forecast made at the end of "
-          f"{pd.Timestamp(day, unit='D'):%Y-%m-%d}.")
+          f"{pd.Timestamp(day, unit='D'):%Y-%m-%d}.\n"
+          "In testing, today's count was a better guess for dogs, and 8 weeks was no better than\n"
+          "last year's count for cats and all animals. See docs/forecast.md.")
     for name, species in GROUPS.items():
         stays = pick(known, species)
         print(f"\n{name}: {in_care(stays, day):,} today")
