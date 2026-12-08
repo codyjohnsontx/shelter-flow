@@ -6,6 +6,7 @@ Another shelter's export only has to be turned into these same columns:
     kind       "intake" or "outcome"
     row        row number in the raw file, 1 = first row under the header
     animal_id, species, time, type
+    age        age as written on that record, such as "4 weeks"
     raw        every original field joined together, used to spot exact duplicates
 """
 
@@ -27,6 +28,7 @@ def to_events(raw, kind, times):
         "species": raw["Animal Type"],
         "time": times,
         "type": raw[f"{kind.title()} Type"],
+        "age": raw[f"Age upon {kind.title()}"],
         "raw": raw.agg("|".join, axis=1),
     })
 
