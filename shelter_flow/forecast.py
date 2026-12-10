@@ -114,7 +114,7 @@ def walk_forward(here, leave, arrivals):
     """
     totals = []
     for new in arrivals:
-        older = np.append(0, here[:-1])  # everyone gets a day older
+        older = np.append(0.0, here[:-1])  # everyone gets a day older; 0.0 keeps fractions
         older[-1] += here[-1]            # the last group only grows older together
         older[0] = new
         here = older * (1 - leave)

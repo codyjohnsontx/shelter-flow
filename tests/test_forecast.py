@@ -46,6 +46,11 @@ def test_walk_forward():
     assert f.walk_forward(np.array([10, 0, 0]), leave, [4, 4]).tolist() == [9, 8.5]
 
 
+def test_walk_forward_keeps_fractions_of_an_animal_on_the_first_day():
+    # The count of animals here is whole numbers, but expected arrivals are not. Half an animal a day: 0.5, then 1.
+    assert f.walk_forward(np.array([0, 0, 0]), np.zeros(3), [0.5, 0.5]).tolist() == [0.5, 1.0]
+
+
 def test_walk_forward_keeps_the_longest_stayers():
     # 10 animals already in the last group, 1 in 10 leaves each day: 9, then 8.1.
     assert f.walk_forward(np.array([0, 0, 10]), np.array([0, 0, 0.1]), [0, 0]) == pytest.approx([9, 8.1])
