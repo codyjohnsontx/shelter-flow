@@ -1,0 +1,15 @@
+order,version,score,chosen
+0,Same as today,100.0000,False
+1,Same as this time last year,151.7715,False
+2,Today plus last year's change,91.0968,False
+3,"Simplest: one leaving rate from the past year, arrivals like the past 4 weeks",90.1810,False
+4,+ arrivals follow the season of the past 3 years,81.6643,False
+5,"+ recent arrivals averaged over 8 weeks, not 4",79.4628,False
+6,+ each species on its own,77.0294,False
+7,+ very young animals on their own (the chosen method),73.4071,True
+8,"Chosen, but season from last year only",75.8215,False
+9,"Chosen, but leaving rate from the past 13 weeks",82.0747,False
+10,"Chosen, but leaving rate from the past 2 years",74.4585,False
+11,"Chosen, plus leaving rate follows last year's season",72.6782,False
+12,"Chosen, plus half-year leaving rate that follows last year's season",71.8614,False
+13,"Chosen, plus intake type on its own",73.6514,False

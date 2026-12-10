@@ -10,7 +10,7 @@ import pandas as pd
 from shelter_flow.choose import CHOOSE, TRIED, average_error, score
 from shelter_flow.forecast import GROUPS, HORIZONS
 from shelter_flow.replay import REPLAY
-from shelter_flow.report import DOCS, plt
+from shelter_flow.report import DOCS, SOURCE, plt
 
 TEMPLATE = Path(__file__).with_name("forecast_template.md")
 METHODS = ["Forecast", "Same as today", "Same as this time last year", "Today plus last year's change"]
@@ -80,8 +80,10 @@ def draw_errors(table, path):
     axes[0].set_ylim(bottom=0)
     axes[0].set_ylabel("Average miss, in animals")
     fig.suptitle("Average miss, 2021 to May 2025 (lower is better)")
-    fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=4, frameon=False)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="lower center", ncol=4, frameon=False,
+               bbox_to_anchor=(0.5, 0.035))
+    fig.text(0.01, 0.01, SOURCE, fontsize=7.5, color="#666666")
+    fig.tight_layout(rect=(0, 0.1, 1, 1))
     fig.savefig(path, dpi=130)
     plt.close(fig)
 
@@ -98,7 +100,8 @@ def draw_replay(table, path):
     ax.set_ylim(0, rows["high"].max() * 1.2)
     ax.legend(loc="upper right", ncol=3, frameon=False)
     tidy(ax)
-    fig.tight_layout()
+    fig.text(0.01, 0.01, SOURCE, fontsize=7.5, color="#666666")
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(path, dpi=130)
     plt.close(fig)
 

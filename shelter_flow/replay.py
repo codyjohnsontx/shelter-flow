@@ -15,7 +15,7 @@ from shelter_flow.forecast import (GROUPS, HORIZONS, day_number, expected_in_car
                                    in_care, known_stays, pick)
 from shelter_flow.load import load_events
 
-REPLAY = Path("data/processed/replay.csv")
+REPLAY = Path("results/replay.csv")
 
 
 def replay(events, days, last_day):

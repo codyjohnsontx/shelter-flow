@@ -18,6 +18,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 TEMPLATE = Path(__file__).with_name("findings_template.md")
 DAILY = Path("data/processed/daily_in_care.csv")
+SOURCE = "Source: Austin Animal Center intake and outcome records, City of Austin open data portal (public domain)"
 DOCS = Path("docs")
 IN_CARE = ["matched", "matched_same_day", "still_in_care"]
 
@@ -44,7 +45,8 @@ def draw(daily, path):
     ax.grid(axis="y", alpha=0.3)
     ax.spines[["top", "right"]].set_visible(False)
     ax.legend(loc="upper right", frameon=False)
-    fig.tight_layout()
+    fig.text(0.01, 0.01, SOURCE, fontsize=7.5, color="#666666")
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(path, dpi=130)
     plt.close(fig)
 

@@ -1,0 +1,11 @@
+category,description,intake_rows,outcome_rows
+matched,Intake paired with the next outcome,172123,172123
+matched_same_day,"Paired, but the outcome is stamped at or before the intake on the same day",654,654
+still_in_care,Intake with no outcome yet when the data ends,960,0
+open_too_long,"Intake with no outcome, too old to believe the animal is still there",8,0
+intake_then_intake,Intake followed by another intake with no outcome between,25,0
+in_care_at_start,Outcome for an animal already in care when the data starts,0,917
+outcome_only,"Animal's first record is an outcome, more than a year after the data starts",0,10
+outcome_then_outcome,Outcome after another outcome with no intake between,0,44
+exact_duplicate,Exact copy of another row,36,26
+same_minute_repeat,"Same animal, same minute, same kind of record, different details",6,1

@@ -1,0 +1,298 @@
+group,year,band_order,band,stays
+Dogs,2015,0,Same day,1158
+Dogs,2015,1,1 to 3 days,2168
+Dogs,2015,2,4 to 7 days,3255
+Dogs,2015,3,1 to 2 weeks,1618
+Dogs,2015,4,2 weeks to 1 month,920
+Dogs,2015,5,1 to 2 months,648
+Dogs,2015,6,2 to 3 months,231
+Dogs,2015,7,3 to 6 months,176
+Dogs,2015,8,Over 6 months,91
+Dogs,2016,0,Same day,1014
+Dogs,2016,1,1 to 3 days,2053
+Dogs,2016,2,4 to 7 days,3206
+Dogs,2016,3,1 to 2 weeks,1578
+Dogs,2016,4,2 weeks to 1 month,866
+Dogs,2016,5,1 to 2 months,574
+Dogs,2016,6,2 to 3 months,269
+Dogs,2016,7,3 to 6 months,229
+Dogs,2016,8,Over 6 months,152
+Dogs,2017,0,Same day,1160
+Dogs,2017,1,1 to 3 days,2156
+Dogs,2017,2,4 to 7 days,3299
+Dogs,2017,3,1 to 2 weeks,1505
+Dogs,2017,4,2 weeks to 1 month,750
+Dogs,2017,5,1 to 2 months,554
+Dogs,2017,6,2 to 3 months,216
+Dogs,2017,7,3 to 6 months,194
+Dogs,2017,8,Over 6 months,104
+Dogs,2018,0,Same day,1032
+Dogs,2018,1,1 to 3 days,2186
+Dogs,2018,2,4 to 7 days,2900
+Dogs,2018,3,1 to 2 weeks,1476
+Dogs,2018,4,2 weeks to 1 month,758
+Dogs,2018,5,1 to 2 months,755
+Dogs,2018,6,2 to 3 months,291
+Dogs,2018,7,3 to 6 months,217
+Dogs,2018,8,Over 6 months,131
+Dogs,2019,0,Same day,1046
+Dogs,2019,1,1 to 3 days,2299
+Dogs,2019,2,4 to 7 days,3513
+Dogs,2019,3,1 to 2 weeks,1827
+Dogs,2019,4,2 weeks to 1 month,879
+Dogs,2019,5,1 to 2 months,655
+Dogs,2019,6,2 to 3 months,378
+Dogs,2019,7,3 to 6 months,320
+Dogs,2019,8,Over 6 months,173
+Dogs,2020,0,Same day,467
+Dogs,2020,1,1 to 3 days,1030
+Dogs,2020,2,4 to 7 days,1594
+Dogs,2020,3,1 to 2 weeks,888
+Dogs,2020,4,2 weeks to 1 month,544
+Dogs,2020,5,1 to 2 months,379
+Dogs,2020,6,2 to 3 months,222
+Dogs,2020,7,3 to 6 months,215
+Dogs,2020,8,Over 6 months,183
+Dogs,2021,0,Same day,446
+Dogs,2021,1,1 to 3 days,1157
+Dogs,2021,2,4 to 7 days,1629
+Dogs,2021,3,1 to 2 weeks,1063
+Dogs,2021,4,2 weeks to 1 month,781
+Dogs,2021,5,1 to 2 months,544
+Dogs,2021,6,2 to 3 months,196
+Dogs,2021,7,3 to 6 months,173
+Dogs,2021,8,Over 6 months,176
+Dogs,2022,0,Same day,426
+Dogs,2022,1,1 to 3 days,1039
+Dogs,2022,2,4 to 7 days,1612
+Dogs,2022,3,1 to 2 weeks,1118
+Dogs,2022,4,2 weeks to 1 month,889
+Dogs,2022,5,1 to 2 months,656
+Dogs,2022,6,2 to 3 months,259
+Dogs,2022,7,3 to 6 months,260
+Dogs,2022,8,Over 6 months,151
+Dogs,2023,0,Same day,393
+Dogs,2023,1,1 to 3 days,701
+Dogs,2023,2,4 to 7 days,828
+Dogs,2023,3,1 to 2 weeks,671
+Dogs,2023,4,2 weeks to 1 month,872
+Dogs,2023,5,1 to 2 months,763
+Dogs,2023,6,2 to 3 months,319
+Dogs,2023,7,3 to 6 months,319
+Dogs,2023,8,Over 6 months,200
+Dogs,2024,0,Same day,373
+Dogs,2024,1,1 to 3 days,629
+Dogs,2024,2,4 to 7 days,1079
+Dogs,2024,3,1 to 2 weeks,834
+Dogs,2024,4,2 weeks to 1 month,756
+Dogs,2024,5,1 to 2 months,693
+Dogs,2024,6,2 to 3 months,340
+Dogs,2024,7,3 to 6 months,321
+Dogs,2024,8,Over 6 months,207
+Dogs,2025,0,Same day,143
+Dogs,2025,1,1 to 3 days,236
+Dogs,2025,2,4 to 7 days,395
+Dogs,2025,3,1 to 2 weeks,269
+Dogs,2025,4,2 weeks to 1 month,269
+Dogs,2025,5,1 to 2 months,242
+Dogs,2025,6,2 to 3 months,89
+Dogs,2025,7,3 to 6 months,98
+Dogs,2025,8,Over 6 months,73
+Cats,2015,0,Same day,1361
+Cats,2015,1,1 to 3 days,1630
+Cats,2015,2,4 to 7 days,1133
+Cats,2015,3,1 to 2 weeks,867
+Cats,2015,4,2 weeks to 1 month,805
+Cats,2015,5,1 to 2 months,889
+Cats,2015,6,2 to 3 months,405
+Cats,2015,7,3 to 6 months,208
+Cats,2015,8,Over 6 months,35
+Cats,2016,0,Same day,1052
+Cats,2016,1,1 to 3 days,1129
+Cats,2016,2,4 to 7 days,1227
+Cats,2016,3,1 to 2 weeks,783
+Cats,2016,4,2 weeks to 1 month,692
+Cats,2016,5,1 to 2 months,990
+Cats,2016,6,2 to 3 months,405
+Cats,2016,7,3 to 6 months,270
+Cats,2016,8,Over 6 months,76
+Cats,2017,0,Same day,804
+Cats,2017,1,1 to 3 days,1121
+Cats,2017,2,4 to 7 days,1520
+Cats,2017,3,1 to 2 weeks,788
+Cats,2017,4,2 weeks to 1 month,720
+Cats,2017,5,1 to 2 months,910
+Cats,2017,6,2 to 3 months,406
+Cats,2017,7,3 to 6 months,233
+Cats,2017,8,Over 6 months,68
+Cats,2018,0,Same day,740
+Cats,2018,1,1 to 3 days,886
+Cats,2018,2,4 to 7 days,1585
+Cats,2018,3,1 to 2 weeks,591
+Cats,2018,4,2 weeks to 1 month,723
+Cats,2018,5,1 to 2 months,901
+Cats,2018,6,2 to 3 months,355
+Cats,2018,7,3 to 6 months,214
+Cats,2018,8,Over 6 months,45
+Cats,2019,0,Same day,1037
+Cats,2019,1,1 to 3 days,948
+Cats,2019,2,4 to 7 days,2000
+Cats,2019,3,1 to 2 weeks,865
+Cats,2019,4,2 weeks to 1 month,814
+Cats,2019,5,1 to 2 months,1164
+Cats,2019,6,2 to 3 months,577
+Cats,2019,7,3 to 6 months,286
+Cats,2019,8,Over 6 months,73
+Cats,2020,0,Same day,428
+Cats,2020,1,1 to 3 days,397
+Cats,2020,2,4 to 7 days,733
+Cats,2020,3,1 to 2 weeks,367
+Cats,2020,4,2 weeks to 1 month,412
+Cats,2020,5,1 to 2 months,583
+Cats,2020,6,2 to 3 months,287
+Cats,2020,7,3 to 6 months,224
+Cats,2020,8,Over 6 months,90
+Cats,2021,0,Same day,681
+Cats,2021,1,1 to 3 days,626
+Cats,2021,2,4 to 7 days,1070
+Cats,2021,3,1 to 2 weeks,686
+Cats,2021,4,2 weeks to 1 month,658
+Cats,2021,5,1 to 2 months,736
+Cats,2021,6,2 to 3 months,343
+Cats,2021,7,3 to 6 months,221
+Cats,2021,8,Over 6 months,76
+Cats,2022,0,Same day,448
+Cats,2022,1,1 to 3 days,602
+Cats,2022,2,4 to 7 days,1015
+Cats,2022,3,1 to 2 weeks,608
+Cats,2022,4,2 weeks to 1 month,675
+Cats,2022,5,1 to 2 months,836
+Cats,2022,6,2 to 3 months,317
+Cats,2022,7,3 to 6 months,213
+Cats,2022,8,Over 6 months,49
+Cats,2023,0,Same day,583
+Cats,2023,1,1 to 3 days,628
+Cats,2023,2,4 to 7 days,1087
+Cats,2023,3,1 to 2 weeks,792
+Cats,2023,4,2 weeks to 1 month,800
+Cats,2023,5,1 to 2 months,1040
+Cats,2023,6,2 to 3 months,406
+Cats,2023,7,3 to 6 months,159
+Cats,2023,8,Over 6 months,28
+Cats,2024,0,Same day,707
+Cats,2024,1,1 to 3 days,742
+Cats,2024,2,4 to 7 days,1293
+Cats,2024,3,1 to 2 weeks,755
+Cats,2024,4,2 weeks to 1 month,750
+Cats,2024,5,1 to 2 months,1034
+Cats,2024,6,2 to 3 months,432
+Cats,2024,7,3 to 6 months,244
+Cats,2024,8,Over 6 months,53
+Cats,2025,0,Same day,140
+Cats,2025,1,1 to 3 days,240
+Cats,2025,2,4 to 7 days,503
+Cats,2025,3,1 to 2 weeks,204
+Cats,2025,4,2 weeks to 1 month,185
+Cats,2025,5,1 to 2 months,161
+Cats,2025,6,2 to 3 months,75
+Cats,2025,7,3 to 6 months,67
+Cats,2025,8,Over 6 months,12
+All animals,2015,0,Same day,2932
+All animals,2015,1,1 to 3 days,4172
+All animals,2015,2,4 to 7 days,4429
+All animals,2015,3,1 to 2 weeks,2513
+All animals,2015,4,2 weeks to 1 month,1746
+All animals,2015,5,1 to 2 months,1544
+All animals,2015,6,2 to 3 months,637
+All animals,2015,7,3 to 6 months,398
+All animals,2015,8,Over 6 months,126
+All animals,2016,0,Same day,2591
+All animals,2016,1,1 to 3 days,3522
+All animals,2016,2,4 to 7 days,4500
+All animals,2016,3,1 to 2 weeks,2403
+All animals,2016,4,2 weeks to 1 month,1642
+All animals,2016,5,1 to 2 months,1593
+All animals,2016,6,2 to 3 months,679
+All animals,2016,7,3 to 6 months,503
+All animals,2016,8,Over 6 months,230
+All animals,2017,0,Same day,2432
+All animals,2017,1,1 to 3 days,3740
+All animals,2017,2,4 to 7 days,4890
+All animals,2017,3,1 to 2 weeks,2324
+All animals,2017,4,2 weeks to 1 month,1513
+All animals,2017,5,1 to 2 months,1502
+All animals,2017,6,2 to 3 months,632
+All animals,2017,7,3 to 6 months,438
+All animals,2017,8,Over 6 months,175
+All animals,2018,0,Same day,2166
+All animals,2018,1,1 to 3 days,3437
+All animals,2018,2,4 to 7 days,4532
+All animals,2018,3,1 to 2 weeks,2102
+All animals,2018,4,2 weeks to 1 month,1548
+All animals,2018,5,1 to 2 months,1687
+All animals,2018,6,2 to 3 months,653
+All animals,2018,7,3 to 6 months,433
+All animals,2018,8,Over 6 months,178
+All animals,2019,0,Same day,2398
+All animals,2019,1,1 to 3 days,3600
+All animals,2019,2,4 to 7 days,5619
+All animals,2019,3,1 to 2 weeks,2742
+All animals,2019,4,2 weeks to 1 month,1746
+All animals,2019,5,1 to 2 months,1836
+All animals,2019,6,2 to 3 months,962
+All animals,2019,7,3 to 6 months,615
+All animals,2019,8,Over 6 months,250
+All animals,2020,0,Same day,1134
+All animals,2020,1,1 to 3 days,1710
+All animals,2020,2,4 to 7 days,2439
+All animals,2020,3,1 to 2 weeks,1304
+All animals,2020,4,2 weeks to 1 month,989
+All animals,2020,5,1 to 2 months,971
+All animals,2020,6,2 to 3 months,511
+All animals,2020,7,3 to 6 months,440
+All animals,2020,8,Over 6 months,276
+All animals,2021,0,Same day,1261
+All animals,2021,1,1 to 3 days,2063
+All animals,2021,2,4 to 7 days,2844
+All animals,2021,3,1 to 2 weeks,1799
+All animals,2021,4,2 weeks to 1 month,1497
+All animals,2021,5,1 to 2 months,1304
+All animals,2021,6,2 to 3 months,542
+All animals,2021,7,3 to 6 months,395
+All animals,2021,8,Over 6 months,256
+All animals,2022,0,Same day,1012
+All animals,2022,1,1 to 3 days,1865
+All animals,2022,2,4 to 7 days,2846
+All animals,2022,3,1 to 2 weeks,1766
+All animals,2022,4,2 weeks to 1 month,1594
+All animals,2022,5,1 to 2 months,1538
+All animals,2022,6,2 to 3 months,584
+All animals,2022,7,3 to 6 months,475
+All animals,2022,8,Over 6 months,200
+All animals,2023,0,Same day,1095
+All animals,2023,1,1 to 3 days,1473
+All animals,2023,2,4 to 7 days,2096
+All animals,2023,3,1 to 2 weeks,1499
+All animals,2023,4,2 weeks to 1 month,1699
+All animals,2023,5,1 to 2 months,1821
+All animals,2023,6,2 to 3 months,736
+All animals,2023,7,3 to 6 months,492
+All animals,2023,8,Over 6 months,233
+All animals,2024,0,Same day,1172
+All animals,2024,1,1 to 3 days,1587
+All animals,2024,2,4 to 7 days,2514
+All animals,2024,3,1 to 2 weeks,1627
+All animals,2024,4,2 weeks to 1 month,1541
+All animals,2024,5,1 to 2 months,1758
+All animals,2024,6,2 to 3 months,784
+All animals,2024,7,3 to 6 months,573
+All animals,2024,8,Over 6 months,264
+All animals,2025,0,Same day,306
+All animals,2025,1,1 to 3 days,579
+All animals,2025,2,4 to 7 days,931
+All animals,2025,3,1 to 2 weeks,499
+All animals,2025,4,2 weeks to 1 month,465
+All animals,2025,5,1 to 2 months,407
+All animals,2025,6,2 to 3 months,167
+All animals,2025,7,3 to 6 months,167
+All animals,2025,8,Over 6 months,85

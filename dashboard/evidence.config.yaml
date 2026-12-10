@@ -1,0 +1,64 @@
+# Austin Animal Center capacity forecast. A deliberately quiet palette:
+# ink for what happened, blue for the forecast, warm sand and greys for the simple guesses,
+# amber for hypothetical scenarios. Every chart sets its own series colours from this list.
+appearance:
+  default: light
+  switcher: true
+
+theme:
+  colorPalettes:
+    default:
+      light:
+        - "#2b5c8a"
+        - "#c7782e"
+        - "#5f8f74"
+        - "#8a7fa8"
+        - "#a9a291"
+        - "#6f8aa3"
+        - "#b5564a"
+        - "#3f4b57"
+      dark:
+        - "#7fb0dc"
+        - "#e3a15f"
+        - "#8fc2a3"
+        - "#b5aad3"
+        - "#cbc4b2"
+        - "#9db7cf"
+        - "#e08679"
+        - "#cdd5dd"
+  colorScales:
+    default:
+      light:
+        - "#eef3f8"
+        - "#2b5c8a"
+      dark:
+        - "#1c2733"
+        - "#7fb0dc"
+  colors:
+    primary:
+      light: "#2b5c8a"
+      dark: "#7fb0dc"
+    accent:
+      light: "#c7782e"
+      dark: "#e3a15f"
+    base:
+      light: "#fcfbf8"
+      dark: "#12161b"
+    info:
+      light: "#2b5c8a"
+      dark: "#7fb0dc"
+    positive:
+      light: "#3d7a5a"
+      dark: "#8fc2a3"
+    warning:
+      light: "#b7791f"
+      dark: "#e3b35f"
+    negative:
+      light: "#a8453a"
+      dark: "#e08679"
+
+plugins:
+  components:
+    "@evidence-dev/core-components": {}
+  datasources:
+    "@evidence-dev/csv": {}

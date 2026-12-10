@@ -1,0 +1,10 @@
+group,weeks,verdict,forecast_miss,best_guess,best_guess_miss,winner_from_2022,years_closest,years
+Dogs,2,no,25.9159,Same as today,21.5310,Same as today,3,5
+Dogs,4,no,36.7751,Same as today,27.3009,Same as today,1,5
+Dogs,8,no,50.1085,Same as today,38.8938,Same as today,0,5
+Cats,2,yes,26.2919,Today plus last year's change,32.8319,Forecast,4,5
+Cats,4,yes,39.8582,Today plus last year's change,47.1504,Forecast,2,5
+Cats,8,no,61.8191,Same as this time last year,60.3894,Same as this time last year,2,5
+All animals,2,yes,43.4592,Today plus last year's change,52.2743,Forecast,3,5
+All animals,4,not proven,67.6970,Today plus last year's change,74.3363,Today plus last year's change,2,5
+All animals,8,no,98.3507,Same as this time last year,97.8230,Same as this time last year,2,5

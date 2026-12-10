@@ -1,0 +1,4 @@
+# The frozen results written by `uv run python -m shelter_flow.export`. Counts only.
+name: austin
+type: csv
+options: {}

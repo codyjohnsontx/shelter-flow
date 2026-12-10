@@ -1,0 +1,26 @@
+{
+  "name": "shelter-flow-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Austin Animal Center capacity forecast, explored in the browser. Built with Evidence.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sources": "SEND_ANONYMOUS_USAGE_STATS=no evidence sources",
+    "build": "SEND_ANONYMOUS_USAGE_STATS=no evidence build",
+    "build:strict": "SEND_ANONYMOUS_USAGE_STATS=no evidence build:strict",
+    "dev": "SEND_ANONYMOUS_USAGE_STATS=no evidence dev",
+    "preview": "SEND_ANONYMOUS_USAGE_STATS=no evidence preview"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@evidence-dev/core-components": "5.4.2",
+    "@evidence-dev/csv": "1.0.16",
+    "@evidence-dev/evidence": "40.1.8"
+  },
+  "overrides": {
+    "typescript": "^5.9.0"
+  }
+}

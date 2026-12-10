@@ -1,0 +1,1143 @@
+{
+  "data": {
+    "source": "Austin Animal Center intakes and outcomes, City of Austin open data portal",
+    "first_record": "2013-10-01",
+    "last_record": "2025-05-05",
+    "last_full_day": "2025-05-04",
+    "downloaded": "2026-12-10",
+    "intakes": {
+      "dataset": "wter-evkm",
+      "rows": 173812,
+      "downloaded_at": "2026-12-10T20:02:05+00:00",
+      "sha256": "3473ac90f82fa2c159d49c8803f7e94286afc9388db21b939378c48238a4cabb"
+    },
+    "outcomes": {
+      "dataset": "9t4d-g238",
+      "rows": 173775,
+      "downloaded_at": "2026-12-10T20:02:14+00:00",
+      "sha256": "54c34ab839ae1b2e5564293040930deb69f9ce098c2c903bc6a5b999f818499d"
+    },
+    "start_up_days": 365,
+    "open_years": 5
+  },
+  "matching": {
+    "categories": {
+      "matched": {
+        "description": "Intake paired with the next outcome",
+        "intake_rows": 172123,
+        "outcome_rows": 172123
+      },
+      "matched_same_day": {
+        "description": "Paired, but the outcome is stamped at or before the intake on the same day",
+        "intake_rows": 654,
+        "outcome_rows": 654
+      },
+      "still_in_care": {
+        "description": "Intake with no outcome yet when the data ends",
+        "intake_rows": 960,
+        "outcome_rows": 0
+      },
+      "open_too_long": {
+        "description": "Intake with no outcome, too old to believe the animal is still there",
+        "intake_rows": 8,
+        "outcome_rows": 0
+      },
+      "intake_then_intake": {
+        "description": "Intake followed by another intake with no outcome between",
+        "intake_rows": 25,
+        "outcome_rows": 0
+      },
+      "in_care_at_start": {
+        "description": "Outcome for an animal already in care when the data starts",
+        "intake_rows": 0,
+        "outcome_rows": 917
+      },
+      "outcome_only": {
+        "description": "Animal's first record is an outcome, more than a year after the data starts",
+        "intake_rows": 0,
+        "outcome_rows": 10
+      },
+      "outcome_then_outcome": {
+        "description": "Outcome after another outcome with no intake between",
+        "intake_rows": 0,
+        "outcome_rows": 44
+      },
+      "exact_duplicate": {
+        "description": "Exact copy of another row",
+        "intake_rows": 36,
+        "outcome_rows": 26
+      },
+      "same_minute_repeat": {
+        "description": "Same animal, same minute, same kind of record, different details",
+        "intake_rows": 6,
+        "outcome_rows": 1
+      }
+    },
+    "paired": 172777,
+    "paired_share": 0.9940452903136723
+  },
+  "in_care": {
+    "All animals": {
+      "last_day": 963,
+      "low": 486,
+      "low_day": "2015-02-10",
+      "high": 1527,
+      "high_day": "2019-06-19",
+      "high_since_2021": 1416
+    },
+    "Cats": {
+      "last_day": 392,
+      "low": 102,
+      "low_day": "2015-02-16",
+      "high": 919,
+      "high_day": "2019-06-20",
+      "high_since_2021": 762
+    },
+    "Dogs": {
+      "last_day": 554,
+      "low": 323,
+      "low_day": "2021-05-11",
+      "high": 843,
+      "high_day": "2018-12-10",
+      "high_since_2021": 646
+    }
+  },
+  "forecast": {
+    "horizons_days": [
+      14,
+      28,
+      56
+    ],
+    "choosing_cutoff": "2019-12-31",
+    "step_days": 14,
+    "range_years": 3,
+    "year_days": 364,
+    "oldest_days": 180,
+    "test_dates": 113,
+    "choosing_dates": 110,
+    "first_forecast": "2015-09-30",
+    "last_forecast": "2025-04-16"
+  },
+  "periods": {
+    "test": "Test: 2021 to May 2025",
+    "test_2022": "Test without 2021: 2022 to May 2025",
+    "covid": "2020 (COVID)",
+    "choosing": "Used to choose the method: 2015 to 2019"
+  },
+  "scores": {
+    "test": {
+      "Dogs": {
+        "2": {
+          "Forecast": 25.91585214670956,
+          "Same as today": 21.530973451327434,
+          "Same as this time last year": 60.442477876106196,
+          "Today plus last year's change": 31.82300884955752,
+          "in_range": 0.8938053097345132,
+          "dates": 113,
+          "closer_than_today": 0.4247787610619469,
+          "worst_miss": 136.8798346665185,
+          "average_in_care": 503.9911504424779
+        },
+        "4": {
+          "Forecast": 36.775102343780915,
+          "Same as today": 27.300884955752213,
+          "Same as this time last year": 60.45132743362832,
+          "Today plus last year's change": 42.203539823008846,
+          "in_range": 0.8584070796460177,
+          "dates": 113,
+          "closer_than_today": 0.3893805309734513,
+          "worst_miss": 171.14601750201086,
+          "average_in_care": 503.9911504424779
+        },
+        "8": {
+          "Forecast": 50.10847578960395,
+          "Same as today": 38.89380530973451,
+          "Same as this time last year": 60.415929203539825,
+          "Today plus last year's change": 56.283185840707965,
+          "in_range": 0.8672566371681416,
+          "dates": 113,
+          "closer_than_today": 0.415929203539823,
+          "worst_miss": 161.86555955590632,
+          "average_in_care": 503.9911504424779
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 26.291880882680132,
+          "Same as today": 42.663716814159294,
+          "Same as this time last year": 60.389380530973455,
+          "Today plus last year's change": 32.83185840707964,
+          "in_range": 0.8495575221238938,
+          "dates": 113,
+          "closer_than_today": 0.6637168141592921,
+          "worst_miss": 89.42079128656854,
+          "average_in_care": 363.9734513274336
+        },
+        "4": {
+          "Forecast": 39.8582410369552,
+          "Same as today": 77.97345132743362,
+          "Same as this time last year": 60.389380530973455,
+          "Today plus last year's change": 47.150442477876105,
+          "in_range": 0.8938053097345132,
+          "dates": 113,
+          "closer_than_today": 0.7433628318584071,
+          "worst_miss": 132.64483152814114,
+          "average_in_care": 363.9734513274336
+        },
+        "8": {
+          "Forecast": 61.81907693396366,
+          "Same as today": 140.46017699115043,
+          "Same as this time last year": 60.389380530973455,
+          "Today plus last year's change": 72.53097345132744,
+          "in_range": 0.911504424778761,
+          "dates": 113,
+          "closer_than_today": 0.7345132743362832,
+          "worst_miss": 224.9989190552851,
+          "average_in_care": 363.9734513274336
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 43.459172304729925,
+          "Same as today": 52.530973451327434,
+          "Same as this time last year": 97.79646017699115,
+          "Today plus last year's change": 52.27433628318584,
+          "in_range": 0.8495575221238938,
+          "dates": 113,
+          "closer_than_today": 0.5663716814159292,
+          "worst_miss": 201.61796710386966,
+          "average_in_care": 884.8407079646017
+        },
+        "4": {
+          "Forecast": 67.69699186753246,
+          "Same as today": 92.32743362831859,
+          "Same as this time last year": 97.80530973451327,
+          "Today plus last year's change": 74.33628318584071,
+          "in_range": 0.9026548672566371,
+          "dates": 113,
+          "closer_than_today": 0.5752212389380531,
+          "worst_miss": 272.3599309686323,
+          "average_in_care": 884.8407079646017
+        },
+        "8": {
+          "Forecast": 98.35072974494715,
+          "Same as today": 161.858407079646,
+          "Same as this time last year": 97.82300884955752,
+          "Today plus last year's change": 110.51327433628319,
+          "in_range": 0.9557522123893806,
+          "dates": 113,
+          "closer_than_today": 0.6548672566371682,
+          "worst_miss": 323.8214328096399,
+          "average_in_care": 884.8407079646017
+        }
+      }
+    },
+    "test_2022": {
+      "Dogs": {
+        "2": {
+          "Forecast": 27.653253787658468,
+          "Same as today": 21.45977011494253,
+          "Same as this time last year": 61.839080459770116,
+          "Today plus last year's change": 31.42528735632184,
+          "in_range": 0.896551724137931,
+          "dates": 87,
+          "closer_than_today": 0.3793103448275862,
+          "worst_miss": 136.8798346665185,
+          "average_in_care": 531.8505747126437
+        },
+        "4": {
+          "Forecast": 40.82427194195353,
+          "Same as today": 29.183908045977013,
+          "Same as this time last year": 61.827586206896555,
+          "Today plus last year's change": 42.747126436781606,
+          "in_range": 0.8390804597701149,
+          "dates": 87,
+          "closer_than_today": 0.3563218390804598,
+          "worst_miss": 171.14601750201086,
+          "average_in_care": 531.8505747126437
+        },
+        "8": {
+          "Forecast": 56.35301056528511,
+          "Same as today": 43.37931034482759,
+          "Same as this time last year": 61.7816091954023,
+          "Today plus last year's change": 59.12643678160919,
+          "in_range": 0.8275862068965517,
+          "dates": 87,
+          "closer_than_today": 0.40229885057471265,
+          "worst_miss": 161.86555955590632,
+          "average_in_care": 531.8505747126437
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 26.142259946174526,
+          "Same as today": 44.89655172413793,
+          "Same as this time last year": 51.160919540229884,
+          "Today plus last year's change": 31.195402298850574,
+          "in_range": 0.8390804597701149,
+          "dates": 87,
+          "closer_than_today": 0.6781609195402298,
+          "worst_miss": 89.42079128656854,
+          "average_in_care": 366.82758620689657
+        },
+        "4": {
+          "Forecast": 39.63383388110611,
+          "Same as today": 83.42528735632185,
+          "Same as this time last year": 51.160919540229884,
+          "Today plus last year's change": 42.59770114942529,
+          "in_range": 0.8735632183908046,
+          "dates": 87,
+          "closer_than_today": 0.7701149425287356,
+          "worst_miss": 132.64483152814114,
+          "average_in_care": 366.82758620689657
+        },
+        "8": {
+          "Forecast": 62.0115433903756,
+          "Same as today": 146.91954022988506,
+          "Same as this time last year": 51.160919540229884,
+          "Today plus last year's change": 61.11494252873563,
+          "in_range": 0.8850574712643678,
+          "dates": 87,
+          "closer_than_today": 0.7586206896551724,
+          "worst_miss": 224.9989190552851,
+          "average_in_care": 366.82758620689657
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 44.47980301064105,
+          "Same as today": 54.60919540229885,
+          "Same as this time last year": 86.75862068965517,
+          "Today plus last year's change": 50.839080459770116,
+          "in_range": 0.8505747126436781,
+          "dates": 87,
+          "closer_than_today": 0.5747126436781609,
+          "worst_miss": 201.61796710386966,
+          "average_in_care": 915.8390804597701
+        },
+        "4": {
+          "Forecast": 70.54383645569014,
+          "Same as today": 99.44827586206897,
+          "Same as this time last year": 86.74712643678161,
+          "Today plus last year's change": 68.88505747126437,
+          "in_range": 0.8735632183908046,
+          "dates": 87,
+          "closer_than_today": 0.5862068965517241,
+          "worst_miss": 272.3599309686323,
+          "average_in_care": 915.8390804597701
+        },
+        "8": {
+          "Forecast": 104.98236140733165,
+          "Same as today": 170.6551724137931,
+          "Same as this time last year": 86.72413793103448,
+          "Today plus last year's change": 100.95402298850574,
+          "in_range": 0.9425287356321839,
+          "dates": 87,
+          "closer_than_today": 0.6551724137931034,
+          "worst_miss": 323.8214328096399,
+          "average_in_care": 915.8390804597701
+        }
+      }
+    },
+    "covid": {
+      "Dogs": {
+        "2": {
+          "Forecast": 30.07239344500604,
+          "Same as today": 23.814814814814813,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 37.18518518518518,
+          "in_range": 0.6296296296296297,
+          "dates": 27,
+          "closer_than_today": 0.3333333333333333,
+          "worst_miss": 76.3202239854968,
+          "average_in_care": 416.0740740740741
+        },
+        "4": {
+          "Forecast": 44.82293810678674,
+          "Same as today": 31.555555555555557,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 52.18518518518518,
+          "in_range": 0.6296296296296297,
+          "dates": 27,
+          "closer_than_today": 0.2222222222222222,
+          "worst_miss": 99.70830468723466,
+          "average_in_care": 416.0740740740741
+        },
+        "8": {
+          "Forecast": 75.22791682249033,
+          "Same as today": 47.370370370370374,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 77.48148148148148,
+          "in_range": 0.48148148148148145,
+          "dates": 27,
+          "closer_than_today": 0.2222222222222222,
+          "worst_miss": 147.93660465229843,
+          "average_in_care": 416.0740740740741
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 45.01333493422677,
+          "Same as today": 36.851851851851855,
+          "Same as this time last year": 213.59259259259258,
+          "Today plus last year's change": 60.18518518518518,
+          "in_range": 0.5925925925925926,
+          "dates": 27,
+          "closer_than_today": 0.2962962962962963,
+          "worst_miss": 95.32966926417163,
+          "average_in_care": 328.25925925925924
+        },
+        "4": {
+          "Forecast": 78.4675690327363,
+          "Same as today": 66.66666666666667,
+          "Same as this time last year": 213.62962962962962,
+          "Today plus last year's change": 105.25925925925925,
+          "in_range": 0.4444444444444444,
+          "dates": 27,
+          "closer_than_today": 0.37037037037037035,
+          "worst_miss": 171.4692991766384,
+          "average_in_care": 328.25925925925924
+        },
+        "8": {
+          "Forecast": 135.8554844369524,
+          "Same as today": 126.0,
+          "Same as this time last year": 213.7037037037037,
+          "Today plus last year's change": 171.92592592592592,
+          "in_range": 0.2222222222222222,
+          "dates": 27,
+          "closer_than_today": 0.37037037037037035,
+          "worst_miss": 266.1570750938418,
+          "average_in_care": 328.25925925925924
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 71.84922189312675,
+          "Same as today": 48.74074074074074,
+          "Same as this time last year": 358.55555555555554,
+          "Today plus last year's change": 84.33333333333333,
+          "in_range": 0.6296296296296297,
+          "dates": 27,
+          "closer_than_today": 0.2222222222222222,
+          "worst_miss": 161.96148401639766,
+          "average_in_care": 755.7407407407408
+        },
+        "4": {
+          "Forecast": 121.4325654966939,
+          "Same as today": 80.18518518518519,
+          "Same as this time last year": 358.5925925925926,
+          "Today plus last year's change": 137.77777777777777,
+          "in_range": 0.5925925925925926,
+          "dates": 27,
+          "closer_than_today": 0.18518518518518517,
+          "worst_miss": 253.78786052899727,
+          "average_in_care": 755.7407407407408
+        },
+        "8": {
+          "Forecast": 208.51712784215871,
+          "Same as today": 152.44444444444446,
+          "Same as this time last year": 358.6666666666667,
+          "Today plus last year's change": 218.74074074074073,
+          "in_range": 0.25925925925925924,
+          "dates": 27,
+          "closer_than_today": 0.2962962962962963,
+          "worst_miss": 406.513344432597,
+          "average_in_care": 755.7407407407408
+        }
+      }
+    },
+    "choosing": {
+      "Dogs": {
+        "2": {
+          "Forecast": 31.03150415589114,
+          "Same as today": 29.78181818181818,
+          "Same as this time last year": 85.89090909090909,
+          "Today plus last year's change": 42.5,
+          "in_range": 0.7727272727272727,
+          "dates": 110,
+          "closer_than_today": 0.5272727272727272,
+          "worst_miss": 170.68909434615068,
+          "average_in_care": 494.95454545454544
+        },
+        "4": {
+          "Forecast": 40.0060749898809,
+          "Same as today": 39.39449541284404,
+          "Same as this time last year": 86.11009174311927,
+          "Today plus last year's change": 54.71559633027523,
+          "in_range": 0.7798165137614679,
+          "dates": 109,
+          "closer_than_today": 0.47706422018348627,
+          "worst_miss": 238.52432371803297,
+          "average_in_care": 495.7522935779817
+        },
+        "8": {
+          "Forecast": 52.15522806478964,
+          "Same as today": 53.467289719626166,
+          "Same as this time last year": 87.22429906542057,
+          "Today plus last year's change": 76.55140186915888,
+          "in_range": 0.8130841121495327,
+          "dates": 107,
+          "closer_than_today": 0.5046728971962616,
+          "worst_miss": 319.73286759390237,
+          "average_in_care": 496.5420560747664
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 39.681952170523296,
+          "Same as today": 56.86363636363637,
+          "Same as this time last year": 90.44545454545455,
+          "Today plus last year's change": 40.24545454545454,
+          "in_range": 0.8363636363636363,
+          "dates": 110,
+          "closer_than_today": 0.6636363636363637,
+          "worst_miss": 160.95753406818608,
+          "average_in_care": 446.57272727272726
+        },
+        "4": {
+          "Forecast": 54.80613802127538,
+          "Same as today": 98.33944954128441,
+          "Same as this time last year": 89.10091743119266,
+          "Today plus last year's change": 53.10091743119266,
+          "in_range": 0.7981651376146789,
+          "dates": 109,
+          "closer_than_today": 0.7064220183486238,
+          "worst_miss": 199.12278972454715,
+          "average_in_care": 445.61467889908255
+        },
+        "8": {
+          "Forecast": 66.37936973273362,
+          "Same as today": 164.2336448598131,
+          "Same as this time last year": 85.44859813084112,
+          "Today plus last year's change": 71.11214953271028,
+          "in_range": 0.8691588785046729,
+          "dates": 107,
+          "closer_than_today": 0.7757009345794392,
+          "worst_miss": 242.1621170626551,
+          "average_in_care": 442.6261682242991
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 58.90884203617486,
+          "Same as today": 74.50909090909092,
+          "Same as this time last year": 149.4090909090909,
+          "Today plus last year's change": 67.73636363636363,
+          "in_range": 0.8090909090909091,
+          "dates": 110,
+          "closer_than_today": 0.5909090909090909,
+          "worst_miss": 289.6765815547335,
+          "average_in_care": 957.5545454545454
+        },
+        "4": {
+          "Forecast": 81.83528748456814,
+          "Same as today": 126.98165137614679,
+          "Same as this time last year": 149.13761467889907,
+          "Today plus last year's change": 92.63302752293578,
+          "in_range": 0.8256880733944955,
+          "dates": 109,
+          "closer_than_today": 0.6605504587155964,
+          "worst_miss": 283.47918869506987,
+          "average_in_care": 957.4220183486239
+        },
+        "8": {
+          "Forecast": 92.22909951157988,
+          "Same as today": 192.4392523364486,
+          "Same as this time last year": 146.5607476635514,
+          "Today plus last year's change": 121.5607476635514,
+          "in_range": 0.8598130841121495,
+          "dates": 107,
+          "closer_than_today": 0.7383177570093458,
+          "worst_miss": 402.6628782463256,
+          "average_in_care": 955.2149532710281
+        }
+      }
+    }
+  },
+  "coverage": {
+    "test": 0.8869223205506391,
+    "test_2022": 0.8697318007662835,
+    "covid": 0.49794238683127573,
+    "choosing": 0.8179959100204499
+  },
+  "failure_modes": {
+    "dogs_8_weeks_low_by": {
+      "2021": -3.28386703484049,
+      "2022": 33.533807150929434,
+      "2023": 45.65517049572346,
+      "2024": -11.048026217098158,
+      "2025": 10.58669800508563
+    },
+    "cats_8_weeks_summer_high_by": 82.76091612845015,
+    "hindsight_matching_moves_forecast_average": 1.3283184378633262,
+    "hindsight_matching_moves_forecast_most": 4.296185587516902
+  },
+  "by_year": {
+    "2020": {
+      "Dogs": {
+        "2": {
+          "Forecast": 30.07239344500604,
+          "Same as today": 23.814814814814813,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 37.18518518518518,
+          "in_range": 0.6296296296296297
+        },
+        "4": {
+          "Forecast": 44.82293810678674,
+          "Same as today": 31.555555555555557,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 52.18518518518518,
+          "in_range": 0.6296296296296297
+        },
+        "8": {
+          "Forecast": 75.22791682249033,
+          "Same as today": 47.370370370370374,
+          "Same as this time last year": 159.88888888888889,
+          "Today plus last year's change": 77.48148148148148,
+          "in_range": 0.48148148148148145
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 45.01333493422677,
+          "Same as today": 36.851851851851855,
+          "Same as this time last year": 213.59259259259258,
+          "Today plus last year's change": 60.18518518518518,
+          "in_range": 0.5925925925925926
+        },
+        "4": {
+          "Forecast": 78.4675690327363,
+          "Same as today": 66.66666666666667,
+          "Same as this time last year": 213.62962962962962,
+          "Today plus last year's change": 105.25925925925925,
+          "in_range": 0.4444444444444444
+        },
+        "8": {
+          "Forecast": 135.8554844369524,
+          "Same as today": 126.0,
+          "Same as this time last year": 213.7037037037037,
+          "Today plus last year's change": 171.92592592592592,
+          "in_range": 0.2222222222222222
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 71.84922189312675,
+          "Same as today": 48.74074074074074,
+          "Same as this time last year": 358.55555555555554,
+          "Today plus last year's change": 84.33333333333333,
+          "in_range": 0.6296296296296297
+        },
+        "4": {
+          "Forecast": 121.4325654966939,
+          "Same as today": 80.18518518518519,
+          "Same as this time last year": 358.5925925925926,
+          "Today plus last year's change": 137.77777777777777,
+          "in_range": 0.5925925925925926
+        },
+        "8": {
+          "Forecast": 208.51712784215871,
+          "Same as today": 152.44444444444446,
+          "Same as this time last year": 358.6666666666667,
+          "Today plus last year's change": 218.74074074074073,
+          "in_range": 0.25925925925925924
+        }
+      }
+    },
+    "2021": {
+      "Dogs": {
+        "2": {
+          "Forecast": 20.102238963534372,
+          "Same as today": 21.76923076923077,
+          "Same as this time last year": 55.76923076923077,
+          "Today plus last year's change": 33.15384615384615,
+          "in_range": 0.8846153846153846
+        },
+        "4": {
+          "Forecast": 23.22595791912642,
+          "Same as today": 21.0,
+          "Same as this time last year": 55.84615384615385,
+          "Today plus last year's change": 40.38461538461539,
+          "in_range": 0.9230769230769231
+        },
+        "8": {
+          "Forecast": 29.21330173251695,
+          "Same as today": 23.884615384615383,
+          "Same as this time last year": 55.84615384615385,
+          "Today plus last year's change": 46.76923076923077,
+          "in_range": 1.0
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 26.792535554833503,
+          "Same as today": 35.19230769230769,
+          "Same as this time last year": 91.26923076923077,
+          "Today plus last year's change": 38.30769230769231,
+          "in_range": 0.8846153846153846
+        },
+        "4": {
+          "Forecast": 40.609141904604016,
+          "Same as today": 59.73076923076923,
+          "Same as this time last year": 91.26923076923077,
+          "Today plus last year's change": 62.38461538461539,
+          "in_range": 0.9615384615384616
+        },
+        "8": {
+          "Forecast": 61.17505456058525,
+          "Same as today": 118.84615384615384,
+          "Same as this time last year": 91.26923076923077,
+          "Today plus last year's change": 110.73076923076923,
+          "in_range": 1.0
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 40.04398494264274,
+          "Same as today": 45.57692307692308,
+          "Same as this time last year": 134.73076923076923,
+          "Today plus last year's change": 57.07692307692308,
+          "in_range": 0.8461538461538461
+        },
+        "4": {
+          "Forecast": 58.171011899466414,
+          "Same as today": 68.5,
+          "Same as this time last year": 134.80769230769232,
+          "Today plus last year's change": 92.57692307692308,
+          "in_range": 1.0
+        },
+        "8": {
+          "Forecast": 76.16026995158371,
+          "Same as today": 132.42307692307693,
+          "Same as this time last year": 134.96153846153845,
+          "Today plus last year's change": 142.5,
+          "in_range": 1.0
+        }
+      }
+    },
+    "2022": {
+      "Dogs": {
+        "2": {
+          "Forecast": 36.04864015009846,
+          "Same as today": 25.76923076923077,
+          "Same as this time last year": 93.96153846153847,
+          "Today plus last year's change": 37.96153846153846,
+          "in_range": 0.8076923076923077
+        },
+        "4": {
+          "Forecast": 56.9370579034857,
+          "Same as today": 42.46153846153846,
+          "Same as this time last year": 93.92307692307692,
+          "Today plus last year's change": 49.88461538461539,
+          "in_range": 0.6923076923076923
+        },
+        "8": {
+          "Forecast": 67.06326847426884,
+          "Same as today": 66.88461538461539,
+          "Same as this time last year": 93.84615384615384,
+          "Today plus last year's change": 61.80769230769231,
+          "in_range": 0.6538461538461539
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 27.70403487063163,
+          "Same as today": 39.88461538461539,
+          "Same as this time last year": 49.73076923076923,
+          "Today plus last year's change": 27.384615384615383,
+          "in_range": 0.7692307692307693
+        },
+        "4": {
+          "Forecast": 43.47579623387048,
+          "Same as today": 75.1923076923077,
+          "Same as this time last year": 49.73076923076923,
+          "Today plus last year's change": 36.15384615384615,
+          "in_range": 0.7692307692307693
+        },
+        "8": {
+          "Forecast": 66.94437422431851,
+          "Same as today": 141.07692307692307,
+          "Same as this time last year": 49.73076923076923,
+          "Today plus last year's change": 53.84615384615385,
+          "in_range": 0.8461538461538461
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 61.90598818779389,
+          "Same as today": 55.46153846153846,
+          "Same as this time last year": 88.46153846153847,
+          "Today plus last year's change": 58.53846153846154,
+          "in_range": 0.7307692307692307
+        },
+        "4": {
+          "Forecast": 94.16117688041047,
+          "Same as today": 95.26923076923077,
+          "Same as this time last year": 88.42307692307692,
+          "Today plus last year's change": 71.88461538461539,
+          "in_range": 0.7307692307692307
+        },
+        "8": {
+          "Forecast": 112.90846540188694,
+          "Same as today": 164.80769230769232,
+          "Same as this time last year": 88.5,
+          "Today plus last year's change": 93.8076923076923,
+          "in_range": 0.9230769230769231
+        }
+      }
+    },
+    "2023": {
+      "Dogs": {
+        "2": {
+          "Forecast": 27.69451716432049,
+          "Same as today": 15.423076923076923,
+          "Same as this time last year": 73.11538461538461,
+          "Today plus last year's change": 33.38461538461539,
+          "in_range": 0.8846153846153846
+        },
+        "4": {
+          "Forecast": 48.99424713509559,
+          "Same as today": 22.423076923076923,
+          "Same as this time last year": 73.07692307692308,
+          "Today plus last year's change": 52.80769230769231,
+          "in_range": 0.8076923076923077
+        },
+        "8": {
+          "Forecast": 82.96098547077987,
+          "Same as today": 27.923076923076923,
+          "Same as this time last year": 73.0,
+          "Today plus last year's change": 79.26923076923077,
+          "in_range": 0.7692307692307693
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 24.427839816259663,
+          "Same as today": 48.30769230769231,
+          "Same as this time last year": 78.92307692307692,
+          "Today plus last year's change": 36.5,
+          "in_range": 0.9615384615384616
+        },
+        "4": {
+          "Forecast": 33.67509436503152,
+          "Same as today": 89.11538461538461,
+          "Same as this time last year": 78.92307692307692,
+          "Today plus last year's change": 58.84615384615385,
+          "in_range": 0.9230769230769231
+        },
+        "8": {
+          "Forecast": 61.64016158070593,
+          "Same as today": 139.07692307692307,
+          "Same as this time last year": 78.92307692307692,
+          "Today plus last year's change": 85.53846153846153,
+          "in_range": 0.8846153846153846
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 40.69456840776991,
+          "Same as today": 50.73076923076923,
+          "Same as this time last year": 146.73076923076923,
+          "Today plus last year's change": 58.38461538461539,
+          "in_range": 0.8846153846153846
+        },
+        "4": {
+          "Forecast": 70.6338250893528,
+          "Same as today": 98.96153846153847,
+          "Same as this time last year": 146.69230769230768,
+          "Today plus last year's change": 88.61538461538461,
+          "in_range": 0.9230769230769231
+        },
+        "8": {
+          "Forecast": 138.02665166724313,
+          "Same as today": 157.1153846153846,
+          "Same as this time last year": 146.6153846153846,
+          "Today plus last year's change": 146.3846153846154,
+          "in_range": 0.9230769230769231
+        }
+      }
+    },
+    "2024": {
+      "Dogs": {
+        "2": {
+          "Forecast": 21.8534302773649,
+          "Same as today": 23.23076923076923,
+          "Same as this time last year": 30.76923076923077,
+          "Today plus last year's change": 24.46153846153846,
+          "in_range": 0.9615384615384616
+        },
+        "4": {
+          "Forecast": 25.007579086276248,
+          "Same as today": 27.423076923076923,
+          "Same as this time last year": 30.807692307692307,
+          "Today plus last year's change": 29.0,
+          "in_range": 0.9615384615384616
+        },
+        "8": {
+          "Forecast": 31.02086564856991,
+          "Same as today": 42.96153846153846,
+          "Same as this time last year": 30.807692307692307,
+          "Today plus last year's change": 42.65384615384615,
+          "in_range": 1.0
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 27.54533871771716,
+          "Same as today": 49.46153846153846,
+          "Same as this time last year": 34.69230769230769,
+          "Today plus last year's change": 29.73076923076923,
+          "in_range": 0.8461538461538461
+        },
+        "4": {
+          "Forecast": 43.922899922188876,
+          "Same as today": 91.73076923076923,
+          "Same as this time last year": 34.69230769230769,
+          "Today plus last year's change": 36.57692307692308,
+          "in_range": 0.8846153846153846
+        },
+        "8": {
+          "Forecast": 63.97174681042326,
+          "Same as today": 167.3846153846154,
+          "Same as this time last year": 34.69230769230769,
+          "Today plus last year's change": 50.11538461538461,
+          "in_range": 0.8846153846153846
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 37.04470354084384,
+          "Same as today": 62.30769230769231,
+          "Same as this time last year": 43.07692307692308,
+          "Today plus last year's change": 36.65384615384615,
+          "in_range": 0.9230769230769231
+        },
+        "4": {
+          "Forecast": 57.80978875611849,
+          "Same as today": 112.84615384615384,
+          "Same as this time last year": 43.11538461538461,
+          "Today plus last year's change": 53.30769230769231,
+          "in_range": 0.9230769230769231
+        },
+        "8": {
+          "Forecast": 86.02858566342628,
+          "Same as today": 203.53846153846155,
+          "Same as this time last year": 43.03846153846154,
+          "Today plus last year's change": 79.15384615384616,
+          "in_range": 0.9615384615384616
+        }
+      }
+    },
+    "2025": {
+      "Dogs": {
+        "2": {
+          "Forecast": 20.03575579332293,
+          "Same as today": 21.333333333333332,
+          "Same as this time last year": 26.22222222222222,
+          "Today plus last year's change": 27.0,
+          "in_range": 1.0
+        },
+        "4": {
+          "Forecast": 16.366741300406755,
+          "Same as today": 15.444444444444445,
+          "Same as this time last year": 26.22222222222222,
+          "Today plus last year's change": 32.77777777777778,
+          "in_range": 1.0
+        },
+        "8": {
+          "Forecast": 21.72653441619129,
+          "Same as today": 21.333333333333332,
+          "Same as this time last year": 26.22222222222222,
+          "Today plus last year's change": 40.77777777777778,
+          "in_range": 1.0
+        }
+      },
+      "Cats": {
+        "2": {
+          "Forecast": 22.52989631081821,
+          "Same as today": 36.333333333333336,
+          "Same as this time last year": 22.666666666666668,
+          "Today plus last year's change": 31.11111111111111,
+          "in_range": 0.6666666666666666
+        },
+        "4": {
+          "Forecast": 33.35833267865222,
+          "Same as today": 66.77777777777777,
+          "Same as this time last year": 22.666666666666668,
+          "Today plus last year's change": 31.666666666666668,
+          "in_range": 1.0
+        },
+        "8": {
+          "Forecast": 43.171214106782,
+          "Same as today": 127.33333333333333,
+          "Same as this time last year": 22.666666666666668,
+          "Today plus last year's change": 43.333333333333336,
+          "in_range": 1.0
+        }
+      },
+      "All animals": {
+        "2": {
+          "Forecast": 26.5517887087969,
+          "Same as today": 41.111111111111114,
+          "Same as this time last year": 34.77777777777778,
+          "Today plus last year's change": 47.77777777777778,
+          "in_range": 0.8888888888888888
+        },
+        "4": {
+          "Forecast": 38.84324586356846,
+          "Same as today": 74.22222222222223,
+          "Same as this time last year": 34.77777777777778,
+          "Today plus last year's change": 48.22222222222222,
+          "in_range": 1.0
+        },
+        "8": {
+          "Forecast": 41.378796821265155,
+          "Same as today": 131.66666666666666,
+          "Same as this time last year": 34.77777777777778,
+          "Today plus last year's change": 53.333333333333336,
+          "in_range": 1.0
+        }
+      }
+    }
+  },
+  "verdicts": {
+    "Dogs": {
+      "2": {
+        "verdict": "no",
+        "forecast_miss": 25.91585214670956,
+        "best_guess": "Same as today",
+        "best_guess_miss": 21.530973451327434,
+        "winner_from_2022": "Same as today",
+        "years_closest": 3,
+        "years": 5
+      },
+      "4": {
+        "verdict": "no",
+        "forecast_miss": 36.775102343780915,
+        "best_guess": "Same as today",
+        "best_guess_miss": 27.300884955752213,
+        "winner_from_2022": "Same as today",
+        "years_closest": 1,
+        "years": 5
+      },
+      "8": {
+        "verdict": "no",
+        "forecast_miss": 50.10847578960395,
+        "best_guess": "Same as today",
+        "best_guess_miss": 38.89380530973451,
+        "winner_from_2022": "Same as today",
+        "years_closest": 0,
+        "years": 5
+      }
+    },
+    "Cats": {
+      "2": {
+        "verdict": "yes",
+        "forecast_miss": 26.291880882680132,
+        "best_guess": "Today plus last year's change",
+        "best_guess_miss": 32.83185840707964,
+        "winner_from_2022": "Forecast",
+        "years_closest": 4,
+        "years": 5
+      },
+      "4": {
+        "verdict": "yes",
+        "forecast_miss": 39.8582410369552,
+        "best_guess": "Today plus last year's change",
+        "best_guess_miss": 47.150442477876105,
+        "winner_from_2022": "Forecast",
+        "years_closest": 2,
+        "years": 5
+      },
+      "8": {
+        "verdict": "no",
+        "forecast_miss": 61.81907693396366,
+        "best_guess": "Same as this time last year",
+        "best_guess_miss": 60.389380530973455,
+        "winner_from_2022": "Same as this time last year",
+        "years_closest": 2,
+        "years": 5
+      }
+    },
+    "All animals": {
+      "2": {
+        "verdict": "yes",
+        "forecast_miss": 43.459172304729925,
+        "best_guess": "Today plus last year's change",
+        "best_guess_miss": 52.27433628318584,
+        "winner_from_2022": "Forecast",
+        "years_closest": 3,
+        "years": 5
+      },
+      "4": {
+        "verdict": "not proven",
+        "forecast_miss": 67.69699186753246,
+        "best_guess": "Today plus last year's change",
+        "best_guess_miss": 74.33628318584071,
+        "winner_from_2022": "Today plus last year's change",
+        "years_closest": 2,
+        "years": 5
+      },
+      "8": {
+        "verdict": "no",
+        "forecast_miss": 98.35072974494715,
+        "best_guess": "Same as this time last year",
+        "best_guess_miss": 97.82300884955752,
+        "winner_from_2022": "Same as this time last year",
+        "years_closest": 2,
+        "years": 5
+      }
+    }
+  },
+  "tried": {
+    "Same as today": 100.0,
+    "Same as this time last year": 151.7715078981589,
+    "Today plus last year's change": 91.09678935960248,
+    "Simplest: one leaving rate from the past year, arrivals like the past 4 weeks": 90.18098581856688,
+    "+ arrivals follow the season of the past 3 years": 81.6642508883754,
+    "+ recent arrivals averaged over 8 weeks, not 4": 79.46280430538951,
+    "+ each species on its own": 77.02937088462176,
+    "+ very young animals on their own (the chosen method)": 73.40708772129612,
+    "Chosen, but season from last year only": 75.82152122327977,
+    "Chosen, but leaving rate from the past 13 weeks": 82.07474058854784,
+    "Chosen, but leaving rate from the past 2 years": 74.45849659202858,
+    "Chosen, plus leaving rate follows last year's season": 72.67819040909838,
+    "Chosen, plus half-year leaving rate that follows last year's season": 71.86142067700918,
+    "Chosen, plus intake type on its own": 73.65142663392675
+  },
+  "stays": {
+    "All animals": {
+      "stays": 150495,
+      "median_2024": 10.0
+    },
+    "Cats": {
+      "stays": 60832,
+      "median_2024": 9.0
+    },
+    "Dogs": {
+      "stays": 81189,
+      "median_2024": 11.0
+    }
+  },
+  "scenario": {
+    "day": "2025-05-04",
+    "parts": 10,
+    "forecast": {
+      "Dogs": {
+        "2": 547.5837378663849,
+        "4": 536.905247041484,
+        "8": 515.2877222797972
+      },
+      "Cats": {
+        "2": 479.2357759977365,
+        "4": 518.873534202411,
+        "8": 488.3841219697056
+      },
+      "All animals": {
+        "2": 1042.6595929531477,
+        "4": 1075.10454635215,
+        "8": 1025.0433958153378
+      }
+    }
+  }
+}

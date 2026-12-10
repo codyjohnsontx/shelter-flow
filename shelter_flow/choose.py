@@ -17,7 +17,7 @@ from shelter_flow.forecast import (GROUPS, HORIZONS, YEAR, day_number, expected_
 from shelter_flow.load import load_events
 from shelter_flow.match import START_DAYS
 
-CHOOSE = Path("data/processed/choose.csv")
+CHOOSE = Path("results/choose.csv")
 LAST_CHOOSING_DAY = day_number("2019-12-31")
 STEP = 14  # days between replayed dates
 

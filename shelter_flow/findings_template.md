@@ -20,7 +20,7 @@ Each animal's records were put in time order, and each intake was paired with th
 **Do not use the first {start_days} days (shaded). The count there is too low.** The files begin on 2013-10-01 as if the shelter were empty, so the first day shows {first_day} animals. At least {in_care_at_start} more were already in the building or in foster: they have an outcome but no intake. {start_90} of them were still there after 90 days and {start_180} after 180.
 
 - After the shaded period the count runs from {low} ({low_day}) to {high} ({high_day}). On {last_day}, the last full day, it is {last_count}.
-- **This is not a kennel count.** The files have no record of an animal going out to foster, only of leaving for good, so foster animals appear to be included. Kennel use will be lower, and these files cannot say by how much. Check this with someone who knows Austin's records.
+- **This is not a kennel count.** The files have no record of an animal going out to foster, only of leaving for good, so foster animals appear to be included. Kennel use will be lower, and these files cannot say by how much. This is an [open question](start-here.md#open-questions).
 - It counts animals at the end of the day, so an animal in and out on the same day is not counted. It includes wildlife and every other species.
 - It uses the paired visits plus the {still_in_care} animals still in care at the end. Left-over records are not counted.
 
@@ -30,7 +30,7 @@ Each animal's records were put in time order, and each intake was paired with th
 
 2014 covers only the months after the shaded period, and 2025 stops in May.
 
-## Judgment calls for you to decide
+## Judgment calls, each with a default and an alternative
 
 Each one has a default in place now. The rules are all in `shelter_flow/match.py`. Examples list everything on file for that animal.
 
@@ -112,5 +112,5 @@ Austin changed software on 2025-05-05. The newer files ({new_intakes} intakes, {
 - **Animals got new ID numbers.** {new_shared_ids} IDs appear in both systems, so a returning animal cannot be recognised.
 - **Animals in care during the switch cannot be followed by ID.** The new outcomes include {carried} animals that arrived before the switch, and {carried_no_time} of those arrival dates have lost their time of day. The old files show {waiting} intakes with no outcome, a similar number. Matching by name and arrival date links {linked} of them. That is useful as a check but too loose to build on, because many animals have no name.
 - **The two systems overlap slightly.** {new_overlap} new intakes are dated before the old files end, so some arrivals may be in both.
-- **The columns mean different things.** Intake types, outcome types and species lists were all replaced. For example, "Kitten" and "Puppy" are now species, and dead-on-arrival animals have their own outcome. Someone who knows the shelter should decide how they line up.
+- **The columns mean different things.** Intake types, outcome types and species lists were all replaced. For example, "Kitten" and "Puppy" are now species, and dead-on-arrival animals have their own outcome. How they line up is an [open question](start-here.md#open-questions).
 - **The city's site lists no license for the newer files.** The older ones are marked public domain. Check this before relying on them.

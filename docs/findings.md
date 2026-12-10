@@ -2,7 +2,7 @@
 
 Almost entirely, yes. Of 173,812 intakes, 172,777 (99.4%) pair with an outcome. Of 173,775 outcomes, the same 172,777 (99.4%) pair with an intake. Most of the rest are animals who were already there when the records begin or still there when they end. Every row is accounted for in the table below.
 
-The data is Austin Animal Center's public intake and outcome files, 2013-10-01 to 2025-05-05, downloaded 2026-12-08 (UTC). This page is written by `uv run python -m shelter_flow.report`, so edit the template, not this file.
+The data is Austin Animal Center's public intake and outcome files, 2013-10-01 to 2025-05-05, downloaded 2026-12-10 (UTC). This page is written by `uv run python -m shelter_flow.report`, so edit the template, not this file.
 
 ## Where every row went
 
@@ -29,7 +29,7 @@ Each animal's records were put in time order, and each intake was paired with th
 **Do not use the first 365 days (shaded). The count there is too low.** The files begin on 2013-10-01 as if the shelter were empty, so the first day shows 59 animals. At least 917 more were already in the building or in foster: they have an outcome but no intake. 125 of them were still there after 90 days and 33 after 180.
 
 - After the shaded period the count runs from 486 (2015-02-10) to 1,527 (2019-06-19). On 2025-05-04, the last full day, it is 963.
-- **This is not a kennel count.** The files have no record of an animal going out to foster, only of leaving for good, so foster animals appear to be included. Kennel use will be lower, and these files cannot say by how much. Check this with someone who knows Austin's records.
+- **This is not a kennel count.** The files have no record of an animal going out to foster, only of leaving for good, so foster animals appear to be included. Kennel use will be lower, and these files cannot say by how much. This is an [open question](start-here.md#open-questions).
 - It counts animals at the end of the day, so an animal in and out on the same day is not counted. It includes wildlife and every other species.
 - It uses the paired visits plus the 960 animals still in care at the end. Left-over records are not counted.
 
@@ -50,7 +50,7 @@ Each animal's records were put in time order, and each intake was paired with th
 
 2014 covers only the months after the shaded period, and 2025 stops in May.
 
-## Judgment calls for you to decide
+## Judgment calls, each with a default and an alternative
 
 Each one has a default in place now. The rules are all in `shelter_flow/match.py`. Examples list everything on file for that animal.
 
@@ -135,10 +135,10 @@ There are 36 copied intakes and 26 copied outcomes, identical in every field.
 
 ## Why the newer files are left out
 
-Austin changed software on 2025-05-05. The newer files (20,189 intakes, 20,603 outcomes) run from 2025-05-04 20:45 to 2026-12-07 in this download and are still being updated, so these numbers change with each download. They do not join cleanly:
+Austin changed software on 2025-05-05. The newer files (20,267 intakes, 20,656 outcomes) run from 2025-05-04 20:45 to 2026-12-10 in this download and are still being updated, so these numbers change with each download. They do not join cleanly:
 
 - **Animals got new ID numbers.** 0 IDs appear in both systems, so a returning animal cannot be recognised.
 - **Animals in care during the switch cannot be followed by ID.** The new outcomes include 935 animals that arrived before the switch, and 913 of those arrival dates have lost their time of day. The old files show 968 intakes with no outcome, a similar number. Matching by name and arrival date links 616 of them. That is useful as a check but too loose to build on, because many animals have no name.
 - **The two systems overlap slightly.** 6 new intakes are dated before the old files end, so some arrivals may be in both.
-- **The columns mean different things.** Intake types, outcome types and species lists were all replaced. For example, "Kitten" and "Puppy" are now species, and dead-on-arrival animals have their own outcome. Someone who knows the shelter should decide how they line up.
+- **The columns mean different things.** Intake types, outcome types and species lists were all replaced. For example, "Kitten" and "Puppy" are now species, and dead-on-arrival animals have their own outcome. How they line up is an [open question](start-here.md#open-questions).
 - **The city's site lists no license for the newer files.** The older ones are marked public domain. Check this before relying on them.

@@ -1,0 +1,497 @@
+year,group,direction,type,count
+2013,Dogs,Arrivals,Euthanasia Request,19
+2013,Dogs,Arrivals,Owner Surrender,498
+2013,Dogs,Arrivals,Public Assist,197
+2013,Dogs,Arrivals,Stray,1920
+2014,Dogs,Arrivals,Euthanasia Request,83
+2014,Dogs,Arrivals,Owner Surrender,2018
+2014,Dogs,Arrivals,Public Assist,924
+2014,Dogs,Arrivals,Stray,7540
+2015,Dogs,Arrivals,Euthanasia Request,60
+2015,Dogs,Arrivals,Owner Surrender,1906
+2015,Dogs,Arrivals,Public Assist,912
+2015,Dogs,Arrivals,Stray,7446
+2016,Dogs,Arrivals,Euthanasia Request,15
+2016,Dogs,Arrivals,Owner Surrender,1934
+2016,Dogs,Arrivals,Public Assist,871
+2016,Dogs,Arrivals,Stray,7109
+2017,Dogs,Arrivals,Euthanasia Request,5
+2017,Dogs,Arrivals,Owner Surrender,2133
+2017,Dogs,Arrivals,Public Assist,1036
+2017,Dogs,Arrivals,Stray,6761
+2018,Dogs,Arrivals,Owner Surrender,2153
+2018,Dogs,Arrivals,Public Assist,841
+2018,Dogs,Arrivals,Stray,7005
+2019,Dogs,Arrivals,Owner Surrender,2553
+2019,Dogs,Arrivals,Public Assist,814
+2019,Dogs,Arrivals,Stray,7560
+2020,Dogs,Arrivals,Abandoned,143
+2020,Dogs,Arrivals,Owner Surrender,1442
+2020,Dogs,Arrivals,Public Assist,477
+2020,Dogs,Arrivals,Stray,3355
+2021,Dogs,Arrivals,Abandoned,149
+2021,Dogs,Arrivals,Euthanasia Request,1
+2021,Dogs,Arrivals,Owner Surrender,1922
+2021,Dogs,Arrivals,Public Assist,479
+2021,Dogs,Arrivals,Stray,3671
+2021,Dogs,Arrivals,Wildlife,1
+2022,Dogs,Arrivals,Abandoned,212
+2022,Dogs,Arrivals,Owner Surrender,1616
+2022,Dogs,Arrivals,Public Assist,559
+2022,Dogs,Arrivals,Stray,4102
+2023,Dogs,Arrivals,Abandoned,275
+2023,Dogs,Arrivals,Owner Surrender,1220
+2023,Dogs,Arrivals,Public Assist,481
+2023,Dogs,Arrivals,Stray,3106
+2024,Dogs,Arrivals,Abandoned,259
+2024,Dogs,Arrivals,Owner Surrender,1184
+2024,Dogs,Arrivals,Public Assist,590
+2024,Dogs,Arrivals,Stray,3155
+2025,Dogs,Arrivals,Abandoned,77
+2025,Dogs,Arrivals,Owner Surrender,434
+2025,Dogs,Arrivals,Public Assist,228
+2025,Dogs,Arrivals,Stray,1121
+2013,Dogs,Departures,Adoption,868
+2013,Dogs,Departures,Died,6
+2013,Dogs,Departures,Euthanasia,159
+2013,Dogs,Departures,Missing,1
+2013,Dogs,Departures,Return to Owner,652
+2013,Dogs,Departures,Transfer,603
+2014,Dogs,Departures,Adoption,4484
+2014,Dogs,Departures,Died,28
+2014,Dogs,Departures,Euthanasia,615
+2014,Dogs,Departures,Missing,1
+2014,Dogs,Departures,Return to Owner,2960
+2014,Dogs,Departures,Transfer,2452
+2015,Dogs,Departures,Adoption,4475
+2015,Dogs,Departures,Died,33
+2015,Dogs,Departures,Disposal,2
+2015,Dogs,Departures,Euthanasia,419
+2015,Dogs,Departures,Missing,7
+2015,Dogs,Departures,Return to Owner,3151
+2015,Dogs,Departures,Transfer,2178
+2016,Dogs,Departures,Adoption,4839
+2016,Dogs,Departures,Died,42
+2016,Dogs,Departures,Disposal,2
+2016,Dogs,Departures,Euthanasia,179
+2016,Dogs,Departures,Missing,4
+2016,Dogs,Departures,Return to Owner,2968
+2016,Dogs,Departures,Transfer,1907
+2017,Dogs,Departures,Adoption,4689
+2017,Dogs,Departures,Died,26
+2017,Dogs,Departures,Disposal,6
+2017,Dogs,Departures,Euthanasia,97
+2017,Dogs,Departures,Missing,3
+2017,Dogs,Departures,Return to Owner,2867
+2017,Dogs,Departures,Rto-Adopt,109
+2017,Dogs,Departures,Transfer,2141
+2018,Dogs,Departures,Adoption,4767
+2018,Dogs,Departures,Died,39
+2018,Dogs,Departures,Euthanasia,74
+2018,Dogs,Departures,Missing,1
+2018,Dogs,Departures,Return to Owner,2663
+2018,Dogs,Departures,Rto-Adopt,146
+2018,Dogs,Departures,Transfer,2056
+2019,Dogs,Departures,Adoption,5628
+2019,Dogs,Departures,Died,56
+2019,Dogs,Departures,Disposal,11
+2019,Dogs,Departures,Euthanasia,120
+2019,Dogs,Departures,Missing,11
+2019,Dogs,Departures,Return to Owner,2584
+2019,Dogs,Departures,Rto-Adopt,197
+2019,Dogs,Departures,Transfer,2483
+2020,Dogs,Departures,Adoption,2800
+2020,Dogs,Departures,Died,25
+2020,Dogs,Departures,Disposal,14
+2020,Dogs,Departures,Euthanasia,96
+2020,Dogs,Departures,Missing,1
+2020,Dogs,Departures,Return to Owner,1192
+2020,Dogs,Departures,Rto-Adopt,91
+2020,Dogs,Departures,Transfer,1303
+2021,Dogs,Departures,Adoption,3542
+2021,Dogs,Departures,Died,34
+2021,Dogs,Departures,Disposal,13
+2021,Dogs,Departures,Euthanasia,85
+2021,Dogs,Departures,Missing,2
+2021,Dogs,Departures,Not recorded,13
+2021,Dogs,Departures,Return to Owner,1061
+2021,Dogs,Departures,Rto-Adopt,105
+2021,Dogs,Departures,Transfer,1310
+2022,Dogs,Departures,Adoption,3409
+2022,Dogs,Departures,Died,34
+2022,Dogs,Departures,Disposal,13
+2022,Dogs,Departures,Euthanasia,97
+2022,Dogs,Departures,Return to Owner,950
+2022,Dogs,Departures,Rto-Adopt,123
+2022,Dogs,Departures,Stolen,2
+2022,Dogs,Departures,Transfer,1782
+2023,Dogs,Departures,Adoption,3073
+2023,Dogs,Departures,Died,32
+2023,Dogs,Departures,Disposal,16
+2023,Dogs,Departures,Euthanasia,78
+2023,Dogs,Departures,Missing,3
+2023,Dogs,Departures,Not recorded,4
+2023,Dogs,Departures,Return to Owner,685
+2023,Dogs,Departures,Rto-Adopt,84
+2023,Dogs,Departures,Stolen,3
+2023,Dogs,Departures,Transfer,1088
+2024,Dogs,Departures,Adoption,3460
+2024,Dogs,Departures,Died,33
+2024,Dogs,Departures,Disposal,15
+2024,Dogs,Departures,Euthanasia,113
+2024,Dogs,Departures,Lost,1
+2024,Dogs,Departures,Not recorded,6
+2024,Dogs,Departures,Return to Owner,676
+2024,Dogs,Departures,Rto-Adopt,106
+2024,Dogs,Departures,Transfer,822
+2025,Dogs,Departures,Adoption,1134
+2025,Dogs,Departures,Died,13
+2025,Dogs,Departures,Disposal,4
+2025,Dogs,Departures,Euthanasia,55
+2025,Dogs,Departures,Not recorded,5
+2025,Dogs,Departures,Relocate,2
+2025,Dogs,Departures,Return to Owner,238
+2025,Dogs,Departures,Rto-Adopt,26
+2025,Dogs,Departures,Transfer,337
+2013,Cats,Arrivals,Euthanasia Request,12
+2013,Cats,Arrivals,Owner Surrender,315
+2013,Cats,Arrivals,Public Assist,40
+2013,Cats,Arrivals,Stray,942
+2014,Cats,Arrivals,Euthanasia Request,22
+2014,Cats,Arrivals,Owner Surrender,1296
+2014,Cats,Arrivals,Public Assist,188
+2014,Cats,Arrivals,Stray,5423
+2015,Cats,Arrivals,Euthanasia Request,14
+2015,Cats,Arrivals,Owner Surrender,1265
+2015,Cats,Arrivals,Public Assist,131
+2015,Cats,Arrivals,Stray,6071
+2016,Cats,Arrivals,Euthanasia Request,7
+2016,Cats,Arrivals,Owner Surrender,1351
+2016,Cats,Arrivals,Public Assist,183
+2016,Cats,Arrivals,Stray,5089
+2017,Cats,Arrivals,Euthanasia Request,3
+2017,Cats,Arrivals,Owner Surrender,1335
+2017,Cats,Arrivals,Public Assist,114
+2017,Cats,Arrivals,Stray,5033
+2018,Cats,Arrivals,Owner Surrender,1043
+2018,Cats,Arrivals,Public Assist,134
+2018,Cats,Arrivals,Stray,4841
+2019,Cats,Arrivals,Owner Surrender,1612
+2019,Cats,Arrivals,Public Assist,126
+2019,Cats,Arrivals,Stray,6140
+2020,Cats,Arrivals,Abandoned,102
+2020,Cats,Arrivals,Owner Surrender,851
+2020,Cats,Arrivals,Public Assist,105
+2020,Cats,Arrivals,Stray,2390
+2021,Cats,Arrivals,Abandoned,233
+2021,Cats,Arrivals,Euthanasia Request,1
+2021,Cats,Arrivals,Owner Surrender,1233
+2021,Cats,Arrivals,Public Assist,94
+2021,Cats,Arrivals,Stray,3551
+2022,Cats,Arrivals,Abandoned,97
+2022,Cats,Arrivals,Owner Surrender,1129
+2022,Cats,Arrivals,Public Assist,121
+2022,Cats,Arrivals,Stray,3337
+2023,Cats,Arrivals,Abandoned,151
+2023,Cats,Arrivals,Euthanasia Request,1
+2023,Cats,Arrivals,Owner Surrender,835
+2023,Cats,Arrivals,Public Assist,98
+2023,Cats,Arrivals,Stray,4514
+2024,Cats,Arrivals,Abandoned,139
+2024,Cats,Arrivals,Owner Surrender,862
+2024,Cats,Arrivals,Public Assist,97
+2024,Cats,Arrivals,Stray,4948
+2025,Cats,Arrivals,Abandoned,26
+2025,Cats,Arrivals,Owner Surrender,314
+2025,Cats,Arrivals,Public Assist,18
+2025,Cats,Arrivals,Stray,1313
+2013,Cats,Departures,Adoption,452
+2013,Cats,Departures,Died,9
+2013,Cats,Departures,Euthanasia,88
+2013,Cats,Departures,Missing,1
+2013,Cats,Departures,Return to Owner,54
+2013,Cats,Departures,Transfer,578
+2014,Cats,Departures,Adoption,2511
+2014,Cats,Departures,Died,74
+2014,Cats,Departures,Euthanasia,432
+2014,Cats,Departures,Missing,3
+2014,Cats,Departures,Return to Owner,338
+2014,Cats,Departures,Transfer,3529
+2015,Cats,Departures,Adoption,2871
+2015,Cats,Departures,Died,113
+2015,Cats,Departures,Disposal,1
+2015,Cats,Departures,Euthanasia,426
+2015,Cats,Departures,Missing,7
+2015,Cats,Departures,Return to Owner,342
+2015,Cats,Departures,Transfer,3573
+2016,Cats,Departures,Adoption,3109
+2016,Cats,Departures,Died,102
+2016,Cats,Departures,Disposal,3
+2016,Cats,Departures,Euthanasia,238
+2016,Cats,Departures,Missing,13
+2016,Cats,Departures,Return to Owner,313
+2016,Cats,Departures,Transfer,2846
+2017,Cats,Departures,Adoption,3271
+2017,Cats,Departures,Died,96
+2017,Cats,Departures,Disposal,8
+2017,Cats,Departures,Euthanasia,249
+2017,Cats,Departures,Missing,3
+2017,Cats,Departures,Return to Owner,345
+2017,Cats,Departures,Rto-Adopt,25
+2017,Cats,Departures,Transfer,2573
+2018,Cats,Departures,Adoption,3014
+2018,Cats,Departures,Died,94
+2018,Cats,Departures,Euthanasia,166
+2018,Cats,Departures,Missing,4
+2018,Cats,Departures,Return to Owner,291
+2018,Cats,Departures,Rto-Adopt,38
+2018,Cats,Departures,Transfer,2433
+2019,Cats,Departures,Adoption,3650
+2019,Cats,Departures,Died,132
+2019,Cats,Departures,Disposal,32
+2019,Cats,Departures,Euthanasia,192
+2019,Cats,Departures,Missing,3
+2019,Cats,Departures,Return to Owner,332
+2019,Cats,Departures,Rto-Adopt,35
+2019,Cats,Departures,Transfer,3388
+2020,Cats,Departures,Adoption,1956
+2020,Cats,Departures,Died,59
+2020,Cats,Departures,Disposal,31
+2020,Cats,Departures,Euthanasia,134
+2020,Cats,Departures,Relocate,1
+2020,Cats,Departures,Return to Owner,169
+2020,Cats,Departures,Rto-Adopt,37
+2020,Cats,Departures,Transfer,1134
+2021,Cats,Departures,Adoption,3184
+2021,Cats,Departures,Died,78
+2021,Cats,Departures,Disposal,14
+2021,Cats,Departures,Euthanasia,162
+2021,Cats,Departures,Missing,1
+2021,Cats,Departures,Not recorded,3
+2021,Cats,Departures,Relocate,3
+2021,Cats,Departures,Return to Owner,155
+2021,Cats,Departures,Rto-Adopt,37
+2021,Cats,Departures,Transfer,1460
+2022,Cats,Departures,Adoption,3192
+2022,Cats,Departures,Died,54
+2022,Cats,Departures,Disposal,12
+2022,Cats,Departures,Euthanasia,142
+2022,Cats,Departures,Missing,3
+2022,Cats,Departures,Relocate,1
+2022,Cats,Departures,Return to Owner,152
+2022,Cats,Departures,Rto-Adopt,31
+2022,Cats,Departures,Transfer,1176
+2023,Cats,Departures,Adoption,3434
+2023,Cats,Departures,Died,53
+2023,Cats,Departures,Disposal,22
+2023,Cats,Departures,Euthanasia,111
+2023,Cats,Departures,Missing,6
+2023,Cats,Departures,Not recorded,4
+2023,Cats,Departures,Relocate,1
+2023,Cats,Departures,Return to Owner,140
+2023,Cats,Departures,Rto-Adopt,24
+2023,Cats,Departures,Transfer,1728
+2024,Cats,Departures,Adoption,3818
+2024,Cats,Departures,Died,108
+2024,Cats,Departures,Disposal,32
+2024,Cats,Departures,Euthanasia,142
+2024,Cats,Departures,Missing,7
+2024,Cats,Departures,Not recorded,2
+2024,Cats,Departures,Return to Owner,153
+2024,Cats,Departures,Rto-Adopt,19
+2024,Cats,Departures,Transfer,1729
+2025,Cats,Departures,Adoption,973
+2025,Cats,Departures,Died,26
+2025,Cats,Departures,Disposal,9
+2025,Cats,Departures,Euthanasia,73
+2025,Cats,Departures,Return to Owner,73
+2025,Cats,Departures,Rto-Adopt,3
+2025,Cats,Departures,Transfer,430
+2013,All animals,Arrivals,Euthanasia Request,31
+2013,All animals,Arrivals,Owner Surrender,828
+2013,All animals,Arrivals,Public Assist,244
+2013,All animals,Arrivals,Stray,2884
+2013,All animals,Arrivals,Wildlife,195
+2014,All animals,Arrivals,Euthanasia Request,110
+2014,All animals,Arrivals,Owner Surrender,3380
+2014,All animals,Arrivals,Public Assist,1149
+2014,All animals,Arrivals,Stray,13117
+2014,All animals,Arrivals,Wildlife,888
+2015,All animals,Arrivals,Euthanasia Request,78
+2015,All animals,Arrivals,Owner Surrender,3230
+2015,All animals,Arrivals,Public Assist,1081
+2015,All animals,Arrivals,Stray,13677
+2015,All animals,Arrivals,Wildlife,638
+2016,All animals,Arrivals,Euthanasia Request,24
+2016,All animals,Arrivals,Owner Surrender,3359
+2016,All animals,Arrivals,Public Assist,1149
+2016,All animals,Arrivals,Stray,12366
+2016,All animals,Arrivals,Wildlife,770
+2017,All animals,Arrivals,Euthanasia Request,8
+2017,All animals,Arrivals,Owner Surrender,3577
+2017,All animals,Arrivals,Public Assist,1180
+2017,All animals,Arrivals,Stray,12005
+2017,All animals,Arrivals,Wildlife,783
+2018,All animals,Arrivals,Euthanasia Request,2
+2018,All animals,Arrivals,Owner Surrender,3305
+2018,All animals,Arrivals,Public Assist,1087
+2018,All animals,Arrivals,Stray,12008
+2018,All animals,Arrivals,Wildlife,571
+2019,All animals,Arrivals,Euthanasia Request,4
+2019,All animals,Arrivals,Owner Surrender,4290
+2019,All animals,Arrivals,Public Assist,1042
+2019,All animals,Arrivals,Stray,13907
+2019,All animals,Arrivals,Wildlife,479
+2020,All animals,Arrivals,Abandoned,261
+2020,All animals,Arrivals,Owner Surrender,2388
+2020,All animals,Arrivals,Public Assist,598
+2020,All animals,Arrivals,Stray,5822
+2020,All animals,Arrivals,Wildlife,514
+2021,All animals,Arrivals,Abandoned,393
+2021,All animals,Arrivals,Euthanasia Request,2
+2021,All animals,Arrivals,Owner Surrender,3309
+2021,All animals,Arrivals,Public Assist,583
+2021,All animals,Arrivals,Stray,7368
+2021,All animals,Arrivals,Wildlife,382
+2022,All animals,Arrivals,Abandoned,314
+2022,All animals,Arrivals,Owner Surrender,2842
+2022,All animals,Arrivals,Public Assist,748
+2022,All animals,Arrivals,Stray,7580
+2022,All animals,Arrivals,Wildlife,406
+2023,All animals,Arrivals,Abandoned,433
+2023,All animals,Arrivals,Euthanasia Request,1
+2023,All animals,Arrivals,Owner Surrender,2119
+2023,All animals,Arrivals,Public Assist,592
+2023,All animals,Arrivals,Stray,7712
+2023,All animals,Arrivals,Wildlife,364
+2024,All animals,Arrivals,Abandoned,404
+2024,All animals,Arrivals,Euthanasia Request,2
+2024,All animals,Arrivals,Owner Surrender,2128
+2024,All animals,Arrivals,Public Assist,710
+2024,All animals,Arrivals,Stray,8211
+2024,All animals,Arrivals,Wildlife,360
+2025,All animals,Arrivals,Abandoned,105
+2025,All animals,Arrivals,Euthanasia Request,2
+2025,All animals,Arrivals,Owner Surrender,786
+2025,All animals,Arrivals,Public Assist,261
+2025,All animals,Arrivals,Stray,2462
+2025,All animals,Arrivals,Wildlife,129
+2013,All animals,Departures,Adoption,1322
+2013,All animals,Departures,Died,17
+2013,All animals,Departures,Disposal,13
+2013,All animals,Departures,Euthanasia,432
+2013,All animals,Departures,Missing,2
+2013,All animals,Departures,Return to Owner,707
+2013,All animals,Departures,Transfer,1213
+2014,All animals,Departures,Adoption,7025
+2014,All animals,Departures,Died,125
+2014,All animals,Departures,Disposal,107
+2014,All animals,Departures,Euthanasia,1844
+2014,All animals,Departures,Missing,4
+2014,All animals,Departures,Not recorded,4
+2014,All animals,Departures,Relocate,5
+2014,All animals,Departures,Return to Owner,3303
+2014,All animals,Departures,Transfer,6159
+2015,All animals,Departures,Adoption,7374
+2015,All animals,Departures,Died,185
+2015,All animals,Departures,Disposal,24
+2015,All animals,Departures,Euthanasia,1462
+2015,All animals,Departures,Missing,14
+2015,All animals,Departures,Relocate,4
+2015,All animals,Departures,Return to Owner,3505
+2015,All animals,Departures,Transfer,5929
+2016,All animals,Departures,Adoption,8077
+2016,All animals,Departures,Died,180
+2016,All animals,Departures,Disposal,75
+2016,All animals,Departures,Euthanasia,1162
+2016,All animals,Departures,Missing,18
+2016,All animals,Departures,Relocate,4
+2016,All animals,Departures,Return to Owner,3295
+2016,All animals,Departures,Transfer,4852
+2017,All animals,Departures,Adoption,8087
+2017,All animals,Departures,Died,161
+2017,All animals,Departures,Disposal,77
+2017,All animals,Departures,Euthanasia,1084
+2017,All animals,Departures,Missing,6
+2017,All animals,Departures,Relocate,2
+2017,All animals,Departures,Return to Owner,3225
+2017,All animals,Departures,Rto-Adopt,134
+2017,All animals,Departures,Transfer,4870
+2018,All animals,Departures,Adoption,7920
+2018,All animals,Departures,Died,167
+2018,All animals,Departures,Disposal,55
+2018,All animals,Departures,Euthanasia,808
+2018,All animals,Departures,Missing,6
+2018,All animals,Departures,Relocate,3
+2018,All animals,Departures,Return to Owner,2967
+2018,All animals,Departures,Rto-Adopt,184
+2018,All animals,Departures,Transfer,4626
+2019,All animals,Departures,Adoption,9439
+2019,All animals,Departures,Died,208
+2019,All animals,Departures,Disposal,116
+2019,All animals,Departures,Euthanasia,788
+2019,All animals,Departures,Missing,15
+2019,All animals,Departures,Relocate,1
+2019,All animals,Departures,Return to Owner,2939
+2019,All animals,Departures,Rto-Adopt,233
+2019,All animals,Departures,Transfer,6029
+2020,All animals,Departures,Adoption,4860
+2020,All animals,Departures,Died,101
+2020,All animals,Departures,Disposal,92
+2020,All animals,Departures,Euthanasia,698
+2020,All animals,Departures,Missing,1
+2020,All animals,Departures,Not recorded,1
+2020,All animals,Departures,Relocate,1
+2020,All animals,Departures,Return to Owner,1363
+2020,All animals,Departures,Rto-Adopt,128
+2020,All animals,Departures,Transfer,2529
+2021,All animals,Departures,Adoption,6901
+2021,All animals,Departures,Died,126
+2021,All animals,Departures,Disposal,61
+2021,All animals,Departures,Euthanasia,597
+2021,All animals,Departures,Missing,5
+2021,All animals,Departures,Not recorded,16
+2021,All animals,Departures,Relocate,4
+2021,All animals,Departures,Return to Owner,1228
+2021,All animals,Departures,Rto-Adopt,143
+2021,All animals,Departures,Transfer,2880
+2022,All animals,Departures,Adoption,6733
+2022,All animals,Departures,Died,100
+2022,All animals,Departures,Disposal,58
+2022,All animals,Departures,Euthanasia,607
+2022,All animals,Departures,Missing,3
+2022,All animals,Departures,Relocate,1
+2022,All animals,Departures,Return to Owner,1125
+2022,All animals,Departures,Rto-Adopt,155
+2022,All animals,Departures,Stolen,2
+2022,All animals,Departures,Transfer,3096
+2023,All animals,Departures,Adoption,6628
+2023,All animals,Departures,Died,103
+2023,All animals,Departures,Disposal,92
+2023,All animals,Departures,Euthanasia,502
+2023,All animals,Departures,Missing,10
+2023,All animals,Departures,Not recorded,9
+2023,All animals,Departures,Relocate,1
+2023,All animals,Departures,Return to Owner,837
+2023,All animals,Departures,Rto-Adopt,108
+2023,All animals,Departures,Stolen,3
+2023,All animals,Departures,Transfer,2851
+2024,All animals,Departures,Adoption,7430
+2024,All animals,Departures,Died,149
+2024,All animals,Departures,Disposal,78
+2024,All animals,Departures,Euthanasia,566
+2024,All animals,Departures,Lost,2
+2024,All animals,Departures,Missing,7
+2024,All animals,Departures,Not recorded,9
+2024,All animals,Departures,Return to Owner,834
+2024,All animals,Departures,Rto-Adopt,125
+2024,All animals,Departures,Transfer,2620
+2025,All animals,Departures,Adoption,2147
+2025,All animals,Departures,Died,40
+2025,All animals,Departures,Disposal,27
+2025,All animals,Departures,Euthanasia,245
+2025,All animals,Departures,Not recorded,5
+2025,All animals,Departures,Relocate,2
+2025,All animals,Departures,Return to Owner,311
+2025,All animals,Departures,Rto-Adopt,29
+2025,All animals,Departures,Transfer,800
